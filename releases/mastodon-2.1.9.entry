@@ -1,0 +1,10 @@
+(mastodon
+ . [(2 1 9) ((emacs (29 1)) (compat (31)) (persist (0 8)) (tp (0 8)))
+    "Client for fediverse services using the Mastodon API" tar
+    ((:url . "https://codeberg.org/martianh/mastodon.el")
+     (:commit . "20b2a5e83ea8d1dd55c88ed73777fbd00851e426")
+     (:revdesc . "20b2a5e83ea8")
+     (:authors ("Johnson Denen" . "johnson.denen@gmail.com")
+	       ("Marty Hiatt" . "martianh@disroot.org"))
+     (:maintainers ("Marty Hiatt" . "martianh@disroot.org"))
+     (:maintainer "Marty Hiatt" . "martianh@disroot.org"))])

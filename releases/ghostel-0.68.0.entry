@@ -1,0 +1,9 @@
+(ghostel
+ . [(0 68 0) ((emacs (28 1)) (compat (30 1 0 1)))
+    "Terminal emulator powered by libghostty" tar
+    ((:url . "https://github.com/dakra/ghostel")
+     (:commit . "5e84f96b8c157d407b4dde0e0d53cefd50af9675")
+     (:revdesc . "5e84f96b8c15") (:keywords "terminals")
+     (:authors ("Daniel Kraus" . "daniel@kraus.my"))
+     (:maintainers ("Daniel Kraus" . "daniel@kraus.my"))
+     (:maintainer "Daniel Kraus" . "daniel@kraus.my"))])

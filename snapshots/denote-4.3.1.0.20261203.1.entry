@@ -1,0 +1,9 @@
+(denote
+ . [(4 3 1 0 20261203 1) ((emacs (28 1)))
+    "Simple notes with an efficient file-naming scheme" tar
+    ((:url . "https://github.com/protesilaos/denote")
+     (:commit . "3381aaefd7e8ca671ff16ee9708e7b2bcb482daa")
+     (:revdesc . "3381aaefd7e8")
+     (:authors ("Protesilaos" . "info@protesilaos.com"))
+     (:maintainers ("Protesilaos" . "info@protesilaos.com"))
+     (:maintainer "Protesilaos" . "info@protesilaos.com"))])

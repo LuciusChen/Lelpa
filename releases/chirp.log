@@ -1,0 +1,39 @@
+
+ • Building package chirp
+From https://github.com/LuciusChen/chirp
+Checking out 3bf21176e4bcf0c345b7efab8a942642b1f1f046
+Copying files (->) and directories (=>)
+  from /github/workspace/sources/chirp/
+  to /tmp/chirp-HTOuOK/chirp-0.1.0/
+    chirp-actions.el -> chirp-actions.el
+    chirp-backend.el -> chirp-backend.el
+    chirp-core.el -> chirp-core.el
+    chirp-media.el -> chirp-media.el
+    chirp-notifications.el -> chirp-notifications.el
+    chirp-profile.el -> chirp-profile.el
+    chirp-render.el -> chirp-render.el
+    chirp-spam-rules.el -> chirp-spam-rules.el
+    chirp-thread.el -> chirp-thread.el
+    chirp-timeline.el -> chirp-timeline.el
+    chirp-x-cookies.el -> chirp-x-cookies.el
+    chirp-x-transaction.el -> chirp-x-transaction.el
+    chirp-x.el -> chirp-x.el
+    chirp.el -> chirp.el
+Created chirp-0.1.0.tar containing:
+  chirp-0.1.0/
+  chirp-0.1.0/chirp-actions.el
+  chirp-0.1.0/chirp-backend.el
+  chirp-0.1.0/chirp-core.el
+  chirp-0.1.0/chirp-media.el
+  chirp-0.1.0/chirp-notifications.el
+  chirp-0.1.0/chirp-pkg.el
+  chirp-0.1.0/chirp-profile.el
+  chirp-0.1.0/chirp-render.el
+  chirp-0.1.0/chirp-spam-rules.el
+  chirp-0.1.0/chirp-thread.el
+  chirp-0.1.0/chirp-timeline.el
+  chirp-0.1.0/chirp-x-cookies.el
+  chirp-0.1.0/chirp-x-transaction.el
+  chirp-0.1.0/chirp-x.el
+  chirp-0.1.0/chirp.el
+Built chirp in 0.114s, finished at 2026-12-05T10:50:14+0000

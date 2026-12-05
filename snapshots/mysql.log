@@ -1,0 +1,14 @@
+
+ • Building package mysql
+From https://github.com/LuciusChen/mysql.el
+Updating /github/workspace/sources/mysql/
+Checking out e4ac48edcfcc0c6c2d125bf5c9b15679b72952d3
+Copying files (->) and directories (=>)
+  from /github/workspace/sources/mysql/
+  to /tmp/mysql-qUxWwY/mysql-0.3.2/
+    mysql.el -> mysql.el
+Created mysql-0.3.2.tar containing:
+  mysql-0.3.2/
+  mysql-0.3.2/mysql-pkg.el
+  mysql-0.3.2/mysql.el
+Built mysql in 0.691s, finished at 2026-12-05T10:50:08+0000

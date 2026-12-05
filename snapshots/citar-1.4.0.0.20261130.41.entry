@@ -1,0 +1,10 @@
+(citar
+ . [(1 4 0 0 20261130 41)
+    ((emacs (29 1)) (parsebib (4 2)) (org (9 5)) (citeproc (0 9)))
+    "Citation-related commands for org, latex, markdown" tar
+    ((:url . "https://github.com/emacs-citar/citar")
+     (:commit . "2c4da694a8cd73f19ab00d6b4b4c112615a65cd1")
+     (:revdesc . "v1.4.0-41-g2c4da694a8cd")
+     (:authors ("Bruce D'Arcus" . "https://github.com/bdarcus"))
+     (:maintainers ("Bruce D'Arcus" . "https://github.com/bdarcus"))
+     (:maintainer "Bruce D'Arcus" . "https://github.com/bdarcus"))])

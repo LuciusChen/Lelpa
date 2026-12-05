@@ -1,0 +1,19 @@
+
+ • Building package denote-org
+From https://github.com/emacs-straight/denote-org
+Updating /github/workspace/sources/denote-org/
+Checking out bc5a301311dc708ff98d5a782e01070d4be02901
+Copying files (->) and directories (=>)
+  from /github/workspace/sources/denote-org/
+  to /tmp/denote-org-FvEksr/denote-org-0.3.1/
+    denote-org-pkg.el -> denote-org-pkg.el
+    denote-org.el -> denote-org.el
+    dir -> dir
+    denote-org.info -> denote-org.info
+Created denote-org-0.3.1.tar containing:
+  denote-org-0.3.1/
+  denote-org-0.3.1/denote-org-pkg.el
+  denote-org-0.3.1/denote-org.el
+  denote-org-0.3.1/denote-org.info
+  denote-org-0.3.1/dir
+Built denote-org in 0.560s, finished at 2026-12-05T10:49:31+0000

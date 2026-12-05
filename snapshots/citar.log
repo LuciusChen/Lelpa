@@ -1,0 +1,30 @@
+
+ • Building package citar
+From https://github.com/emacs-citar/citar
+Updating /github/workspace/sources/citar/
+Checking out 2c4da694a8cd73f19ab00d6b4b4c112615a65cd1
+Copying files (->) and directories (=>)
+  from /github/workspace/sources/citar/
+  to /tmp/citar-SBIolQ/citar-1.4.0.0.20261130.41/
+    citar-cache.el -> citar-cache.el
+    citar-capf.el -> citar-capf.el
+    citar-citeproc.el -> citar-citeproc.el
+    citar-file.el -> citar-file.el
+    citar-format.el -> citar-format.el
+    citar-latex.el -> citar-latex.el
+    citar-markdown.el -> citar-markdown.el
+    citar-org.el -> citar-org.el
+    citar.el -> citar.el
+Created citar-1.4.0.0.20261130.41.tar containing:
+  citar-1.4.0.0.20261130.41/
+  citar-1.4.0.0.20261130.41/citar-cache.el
+  citar-1.4.0.0.20261130.41/citar-capf.el
+  citar-1.4.0.0.20261130.41/citar-citeproc.el
+  citar-1.4.0.0.20261130.41/citar-file.el
+  citar-1.4.0.0.20261130.41/citar-format.el
+  citar-1.4.0.0.20261130.41/citar-latex.el
+  citar-1.4.0.0.20261130.41/citar-markdown.el
+  citar-1.4.0.0.20261130.41/citar-org.el
+  citar-1.4.0.0.20261130.41/citar-pkg.el
+  citar-1.4.0.0.20261130.41/citar.el
+Built citar in 0.694s, finished at 2026-12-05T10:49:17+0000
