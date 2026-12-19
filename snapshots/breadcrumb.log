@@ -1,0 +1,15 @@
+
+ • Building package breadcrumb
+From https://github.com/emacs-straight/breadcrumb
+Updating /github/workspace/sources/breadcrumb/
+Checking out 25e170f8d8a25b71fc3c9a02716a8cdafa659b7c
+Copying files (->) and directories (=>)
+  from /github/workspace/sources/breadcrumb/
+  to /tmp/breadcrumb-oxo1FG/breadcrumb-1.1.0.0.20261214.2/
+    breadcrumb-pkg.el -> breadcrumb-pkg.el
+    breadcrumb.el -> breadcrumb.el
+Created breadcrumb-1.1.0.0.20261214.2.tar containing:
+  breadcrumb-1.1.0.0.20261214.2/
+  breadcrumb-1.1.0.0.20261214.2/breadcrumb-pkg.el
+  breadcrumb-1.1.0.0.20261214.2/breadcrumb.el
+Built breadcrumb in 1.015s, finished at 2026-12-19T07:59:10+0000

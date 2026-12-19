@@ -1,0 +1,14 @@
+
+ • Building package diredfl
+From https://github.com/purcell/diredfl
+Updating /github/workspace/sources/diredfl/
+Checking out b5cf3c11ffd14029851a6a06decc185bcb8eb5e8
+Copying files (->) and directories (=>)
+  from /github/workspace/sources/diredfl/
+  to /tmp/diredfl-O9sAY1/diredfl-0.5.0.20261206.5/
+    diredfl.el -> diredfl.el
+Created diredfl-0.5.0.20261206.5.tar containing:
+  diredfl-0.5.0.20261206.5/
+  diredfl-0.5.0.20261206.5/diredfl-pkg.el
+  diredfl-0.5.0.20261206.5/diredfl.el
+Built diredfl in 0.694s, finished at 2026-12-19T07:59:37+0000

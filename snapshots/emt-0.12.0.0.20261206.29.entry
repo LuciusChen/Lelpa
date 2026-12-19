@@ -1,0 +1,9 @@
+(emt
+ . [(0 12 0 0 20261206 29) ((emacs (26 1)))
+    "Han word boundaries via jieba-rs" tar
+    ((:url . "https://github.com/LuciusChen/emt")
+     (:commit . "7662c43a9fd9aa41f92bdccb97f23ad1cab67c1f")
+     (:revdesc . "7662c43a9fd9")
+     (:keywords "chinese" "cjk" "tokenizer" "natural language"
+		"segmentation")
+     (:authors ("Roife Wu" . "roifewu@gmail.com")))])

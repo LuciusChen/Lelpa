@@ -1,0 +1,10 @@
+(chirp
+ . [(0 3 0 0 20261217 3) ((emacs (29 1)) (transient (0 7 0)))
+    "Browse X timelines" tar
+    ((:url . "https://github.com/LuciusChen/chirp")
+     (:commit . "be327a637b44085216dea1c1fc6aff2dd9f46de2")
+     (:revdesc . "v0.3.0-3-gbe327a637b44")
+     (:keywords "convenience" "comm")
+     (:authors ("Lucius Chen" . "chenyh572@gmail.com"))
+     (:maintainers ("Lucius Chen" . "chenyh572@gmail.com"))
+     (:maintainer "Lucius Chen" . "chenyh572@gmail.com"))])

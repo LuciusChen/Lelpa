@@ -1,0 +1,35 @@
+
+ • Building package apheleia
+From https://github.com/radian-software/apheleia
+Checking out 3a837640d1b1f968616083d9c1503eab68ee5575
+Copying files (->) and directories (=>)
+  from /github/workspace/sources/apheleia/
+  to /tmp/apheleia-H7M9lb/apheleia-4.7.0/
+    apheleia-dp.el -> apheleia-dp.el
+    apheleia-formatter-context.el -> apheleia-formatter-context.el
+    apheleia-formatters.el -> apheleia-formatters.el
+    apheleia-log.el -> apheleia-log.el
+    apheleia-rcs.el -> apheleia-rcs.el
+    apheleia-utils.el -> apheleia-utils.el
+    apheleia.el -> apheleia.el
+    scripts/formatters => scripts/formatters
+Created apheleia-4.7.0.tar containing:
+  apheleia-4.7.0/
+  apheleia-4.7.0/apheleia-dp.el
+  apheleia-4.7.0/apheleia-formatter-context.el
+  apheleia-4.7.0/apheleia-formatters.el
+  apheleia-4.7.0/apheleia-log.el
+  apheleia-4.7.0/apheleia-pkg.el
+  apheleia-4.7.0/apheleia-rcs.el
+  apheleia-4.7.0/apheleia-utils.el
+  apheleia-4.7.0/apheleia.el
+  apheleia-4.7.0/scripts/
+  apheleia-4.7.0/scripts/formatters/
+  apheleia-4.7.0/scripts/formatters/apheleia-docformatter
+  apheleia-4.7.0/scripts/formatters/apheleia-from-project-root
+  apheleia-4.7.0/scripts/formatters/apheleia-mix-format
+  apheleia-4.7.0/scripts/formatters/apheleia-npx
+  apheleia-4.7.0/scripts/formatters/apheleia-phpcs
+  apheleia-4.7.0/scripts/formatters/apheleia-pkl
+  apheleia-4.7.0/scripts/formatters/pnp-bin.js
+Built apheleia in 0.058s, finished at 2026-12-19T08:00:35+0000

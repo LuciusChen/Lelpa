@@ -1,0 +1,9 @@
+(breadcrumb
+ . [(1 1 0 0 20261214 2) ((emacs (28 1)) (project (0 9 8)))
+    "Project and imenu-based breadcrumb paths" tar
+    ((:url . "https://github.com/emacs-straight/breadcrumb")
+     (:commit . "25e170f8d8a25b71fc3c9a02716a8cdafa659b7c")
+     (:revdesc . "25e170f8d8a2")
+     (:authors ("João Távora" . "joaotavora@gmail.com"))
+     (:maintainers ("João Távora" . "joaotavora@gmail.com"))
+     (:maintainer "João Távora" . "joaotavora@gmail.com"))])

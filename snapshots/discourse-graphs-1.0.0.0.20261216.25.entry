@@ -1,0 +1,8 @@
+(discourse-graphs
+ . [(1 0 0 0 20261216 25)
+    ((emacs (29 1)) (transient (0 4 0)) (websocket (1 13)))
+    "Discourse Graph for org-mode with SQLite" tar
+    ((:url . "https://github.com/")
+     (:commit . "dc188b56b3f98055e1f865e5cb090579cfe44170")
+     (:revdesc . "dc188b56b3f9")
+     (:keywords "org" "notes" "knowledge-management"))])

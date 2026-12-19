@@ -1,0 +1,7 @@
+(meow
+ . [(1 5 0 0 20261209 70) ((emacs (27 1))) "Yet Another modal editing"
+    tar
+    ((:url . "https://www.github.com/DogLooksGood/meow")
+     (:commit . "ab5925393aa8cc60f4633cef1ac746ee588b73da")
+     (:revdesc . "ab5925393aa8")
+     (:keywords "convenience" "modal-editing"))])
