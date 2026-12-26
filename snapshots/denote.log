@@ -1,0 +1,19 @@
+
+ • Building package denote
+From https://github.com/emacs-straight/denote
+Updating /github/workspace/sources/denote/
+Checking out fc75c1b0c8131836b2f33b159710969bca5bd6c9
+Copying files (->) and directories (=>)
+  from /github/workspace/sources/denote/
+  to /tmp/denote-G3xqIW/denote-4.3.1.0.20261225.5/
+    denote-pkg.el -> denote-pkg.el
+    denote.el -> denote.el
+    dir -> dir
+    denote.info -> denote.info
+Created denote-4.3.1.0.20261225.5.tar containing:
+  denote-4.3.1.0.20261225.5/
+  denote-4.3.1.0.20261225.5/denote-pkg.el
+  denote-4.3.1.0.20261225.5/denote.el
+  denote-4.3.1.0.20261225.5/denote.info
+  denote-4.3.1.0.20261225.5/dir
+Built denote in 1.989s, finished at 2026-12-26T08:44:40+0000

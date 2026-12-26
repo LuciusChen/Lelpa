@@ -1,0 +1,20 @@
+
+ • Building package doom-modeline
+From https://github.com/seagle0128/doom-modeline
+Updating /github/workspace/sources/doom-modeline/
+Checking out 4d89986ad13da41f1d73a0cfbfae4c1551c50cbe
+Copying files (->) and directories (=>)
+  from /github/workspace/sources/doom-modeline/
+  to /tmp/doom-modeline-X7rBfN/doom-modeline-4.3.0.0.20261223.27/
+    doom-modeline-core.el -> doom-modeline-core.el
+    doom-modeline-env.el -> doom-modeline-env.el
+    doom-modeline-segments.el -> doom-modeline-segments.el
+    doom-modeline.el -> doom-modeline.el
+Created doom-modeline-4.3.0.0.20261223.27.tar containing:
+  doom-modeline-4.3.0.0.20261223.27/
+  doom-modeline-4.3.0.0.20261223.27/doom-modeline-core.el
+  doom-modeline-4.3.0.0.20261223.27/doom-modeline-env.el
+  doom-modeline-4.3.0.0.20261223.27/doom-modeline-pkg.el
+  doom-modeline-4.3.0.0.20261223.27/doom-modeline-segments.el
+  doom-modeline-4.3.0.0.20261223.27/doom-modeline.el
+Built doom-modeline in 1.118s, finished at 2026-12-26T08:44:48+0000

@@ -1,0 +1,9 @@
+(blame-reveal
+ . [(0 5 0 20261216 53) ((emacs (28 1)) (transient (0 4 0)))
+    "Git blame visualization in fringe" tar
+    ((:url . "https://github.com/LuciusChen/blame-reveal")
+     (:commit . "2c46e6ac7cb72065fc4af0e38c86b086b0eb4029")
+     (:revdesc . "2c46e6ac7cb7") (:keywords "git" "vc" "convenience")
+     (:authors ("Lucius Chen" . "chenyh572@gmail.com"))
+     (:maintainers ("Lucius Chen" . "chenyh572@gmail.com"))
+     (:maintainer "Lucius Chen" . "chenyh572@gmail.com"))])

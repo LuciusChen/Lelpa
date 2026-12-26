@@ -1,0 +1,9 @@
+(company
+ . [(1 1 0 0 20261224 108) ((emacs (26 1)) (posframe (1 5 1)))
+    "Modular text completion framework" tar
+    ((:url . "http://company-mode.github.io/")
+     (:commit . "a230bd64e2d78d98e5d0ddf9930cf8fbba39c8da")
+     (:revdesc . "1.1.0-108-ga230bd64e2d7")
+     (:keywords "abbrev" "convenience" "matching")
+     (:maintainers ("Dmitry Gutov" . "dmitry@gutov.dev"))
+     (:maintainer "Dmitry Gutov" . "dmitry@gutov.dev"))])

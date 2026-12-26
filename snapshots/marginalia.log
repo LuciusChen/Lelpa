@@ -1,0 +1,14 @@
+
+ • Building package marginalia
+From https://github.com/minad/marginalia
+Updating /github/workspace/sources/marginalia/
+Checking out f0dfc9e64b100bec3e7a2e08c8d4c7a067a3dd9b
+Copying files (->) and directories (=>)
+  from /github/workspace/sources/marginalia/
+  to /tmp/marginalia-W0m9yB/marginalia-2.13.0.20261222.8/
+    marginalia.el -> marginalia.el
+Created marginalia-2.13.0.20261222.8.tar containing:
+  marginalia-2.13.0.20261222.8/
+  marginalia-2.13.0.20261222.8/marginalia-pkg.el
+  marginalia-2.13.0.20261222.8/marginalia.el
+Built marginalia in 0.887s, finished at 2026-12-26T08:45:23+0000

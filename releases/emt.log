@@ -1,0 +1,13 @@
+
+ • Building package emt
+From https://github.com/LuciusChen/emt
+Checking out 73f40c16cc5d7c6f097065040c3e44f95cd435ff
+Copying files (->) and directories (=>)
+  from /github/workspace/sources/emt/
+  to /tmp/emt-EMvkuF/emt-0.12.3/
+    emt.el -> emt.el
+Created emt-0.12.3.tar containing:
+  emt-0.12.3/
+  emt-0.12.3/emt-pkg.el
+  emt-0.12.3/emt.el
+Built emt in 0.100s, finished at 2026-12-26T08:45:59+0000

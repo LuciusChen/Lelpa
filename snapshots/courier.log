@@ -1,0 +1,14 @@
+
+ • Building package courier
+From https://github.com/LuciusChen/courier
+Updating /github/workspace/sources/courier/
+Checking out 26e7303bd7181aa6d873b000998de48a182196e4
+Copying files (->) and directories (=>)
+  from /github/workspace/sources/courier/
+  to /tmp/courier-1HMhJj/courier-0.2.0.0.20261216.35/
+    courier.el -> courier.el
+Created courier-0.2.0.0.20261216.35.tar containing:
+  courier-0.2.0.0.20261216.35/
+  courier-0.2.0.0.20261216.35/courier-pkg.el
+  courier-0.2.0.0.20261216.35/courier.el
+Built courier in 0.886s, finished at 2026-12-26T08:44:36+0000
