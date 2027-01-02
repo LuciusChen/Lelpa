@@ -1,0 +1,9 @@
+(denote-org
+ . [(0 3 1 0 20261231 1) ((emacs (28 1)) (denote (4 0 0)))
+    "Denote extensions for Org mode" tar
+    ((:url . "https://github.com/protesilaos/denote-org")
+     (:commit . "95277d8d2963820727ee0506e836250dec9b476b")
+     (:revdesc . "95277d8d2963")
+     (:authors ("Protesilaos" . "info@protesilaos.com"))
+     (:maintainers ("Protesilaos" . "info@protesilaos.com"))
+     (:maintainer "Protesilaos" . "info@protesilaos.com"))])

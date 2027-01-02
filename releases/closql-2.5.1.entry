@@ -1,0 +1,14 @@
+(closql
+ . [(2 5 1)
+    ((emacs (28 1)) (compat (31 1)) (cond-let (1 1)) (emacsql (4 4))
+     (llama (1 0)))
+    "Store EIEIO objects using EmacSQL" tar
+    ((:url . "https://github.com/emacscollective/closql")
+     (:commit . "c9230744e104efe1751dd27245e9700a40018425")
+     (:revdesc . "v2.5.1-0-gc9230744e104") (:keywords "extensions")
+     (:authors
+      ("Jonas Bernoulli" . "emacs.closql@jonas.bernoulli.dev"))
+     (:maintainers
+      ("Jonas Bernoulli" . "emacs.closql@jonas.bernoulli.dev"))
+     (:maintainer "Jonas Bernoulli"
+		  . "emacs.closql@jonas.bernoulli.dev"))])

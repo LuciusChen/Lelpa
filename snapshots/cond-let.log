@@ -1,0 +1,14 @@
+
+ • Building package cond-let
+From https://github.com/tarsius/cond-let
+Updating /github/workspace/sources/cond-let/
+Checking out b07b86d81783df3ab6e862485906733bfd11e859
+Copying files (->) and directories (=>)
+  from /github/workspace/sources/cond-let/
+  to /tmp/cond-let-tWpffl/cond-let-1.1.7/
+    cond-let.el -> cond-let.el
+Created cond-let-1.1.7.tar containing:
+  cond-let-1.1.7/
+  cond-let-1.1.7/cond-let-pkg.el
+  cond-let-1.1.7/cond-let.el
+Built cond-let in 0.715s, finished at 2027-01-02T09:15:16+0000

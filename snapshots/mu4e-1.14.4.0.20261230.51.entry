@@ -1,0 +1,8 @@
+(mu4e
+ . [(1 14 4 0 20261230 51) nil "Mu-based mua for emacs" tar
+    ((:url . "https://www.djcbsoftware.nl/code/mu/")
+     (:commit . "6ff4fef84769bc2c4c2833915fa2207f2c07455e")
+     (:revdesc . "v1.14.4-51-g6ff4fef84769") (:keywords "email")
+     (:authors ("Dirk-Jan C. Binnema" . "djcb@djcbsoftware.nl"))
+     (:maintainers ("Dirk-Jan C. Binnema" . "djcb@djcbsoftware.nl"))
+     (:maintainer "Dirk-Jan C. Binnema" . "djcb@djcbsoftware.nl"))])

@@ -1,0 +1,19 @@
+
+ • Building package denote-markdown
+From https://github.com/emacs-straight/denote-markdown
+Updating /github/workspace/sources/denote-markdown/
+Checking out f86f3b568b53ca5fdcc056ff1bd6bff1c0d01bd7
+Copying files (->) and directories (=>)
+  from /github/workspace/sources/denote-markdown/
+  to /tmp/denote-markdown-2s2eXE/denote-markdown-0.3.0.0.20261231.3/
+    denote-markdown-pkg.el -> denote-markdown-pkg.el
+    denote-markdown.el -> denote-markdown.el
+    dir -> dir
+    denote-markdown.info -> denote-markdown.info
+Created denote-markdown-0.3.0.0.20261231.3.tar containing:
+  denote-markdown-0.3.0.0.20261231.3/
+  denote-markdown-0.3.0.0.20261231.3/denote-markdown-pkg.el
+  denote-markdown-0.3.0.0.20261231.3/denote-markdown.el
+  denote-markdown-0.3.0.0.20261231.3/denote-markdown.info
+  denote-markdown-0.3.0.0.20261231.3/dir
+Built denote-markdown in 0.807s, finished at 2027-01-02T09:15:26+0000

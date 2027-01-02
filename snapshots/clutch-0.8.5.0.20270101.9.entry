@@ -1,0 +1,9 @@
+(clutch
+ . [(0 8 5 0 20270101 9) ((emacs (29 1)) (transient (0 7 0)))
+    "Interactive database client" tar
+    ((:url . "https://github.com/LuciusChen/clutch")
+     (:commit . "3cf782764cd1b16c2e9c834ce78be55ad94a3647")
+     (:revdesc . "3cf782764cd1") (:keywords "comm" "data" "tools")
+     (:authors ("Lucius Chen" . "chenyh572@gmail.com"))
+     (:maintainers ("Lucius Chen" . "chenyh572@gmail.com"))
+     (:maintainer "Lucius Chen" . "chenyh572@gmail.com"))])

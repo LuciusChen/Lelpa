@@ -1,0 +1,9 @@
+(denote-journal
+ . [(0 3 0 0 20270102 4) ((emacs (28 1)) (denote (4 0 0)))
+    "Convenience functions for daily journaling with Denote" tar
+    ((:url . "https://github.com/protesilaos/denote-journal")
+     (:commit . "42ac0b1cd058dc093d5ffd96782cef094cc5add0")
+     (:revdesc . "42ac0b1cd058")
+     (:authors ("Protesilaos" . "info@protesilaos.com"))
+     (:maintainers ("Protesilaos" . "info@protesilaos.com"))
+     (:maintainer "Protesilaos" . "info@protesilaos.com"))])

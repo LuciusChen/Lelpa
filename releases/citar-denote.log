@@ -1,0 +1,18 @@
+
+ • Building package citar-denote
+From https://github.com/pprevos/citar-denote
+Checking out 99785ffc52b4fdfd37fc71daa8a529128924c5fb
+Copying files (->) and directories (=>)
+  from /github/workspace/sources/citar-denote/
+  to /tmp/citar-denote-gPUL1Z/citar-denote-2.5.4/
+    citar-denote.el -> citar-denote.el
+    citar-denote.info -> citar-denote.info
+    citar-denote.texi -> citar-denote.texi
+Generating citar-denote.info
+Created citar-denote-2.5.4.tar containing:
+  citar-denote-2.5.4/
+  citar-denote-2.5.4/citar-denote-pkg.el
+  citar-denote-2.5.4/citar-denote.el
+  citar-denote-2.5.4/citar-denote.info
+  citar-denote-2.5.4/dir
+Built citar-denote in 0.171s, finished at 2027-01-02T09:16:25+0000

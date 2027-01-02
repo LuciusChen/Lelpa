@@ -1,0 +1,9 @@
+(ob-clutch
+ . [(0 2 2) ((emacs (29 1)) (clutch (0 7 2)))
+    "Org-Babel integration for clutch database client" tar
+    ((:url . "https://github.com/LuciusChen/ob-clutch")
+     (:commit . "c752923aaafd6e4a9db69626f21b13313b0bc1e8")
+     (:revdesc . "c752923aaafd") (:keywords "languages" "data")
+     (:authors ("Lucius Chen" . "chenyh572@gmail.com"))
+     (:maintainers ("Lucius Chen" . "chenyh572@gmail.com"))
+     (:maintainer "Lucius Chen" . "chenyh572@gmail.com"))])

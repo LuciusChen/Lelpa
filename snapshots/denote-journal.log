@@ -1,0 +1,19 @@
+
+ • Building package denote-journal
+From https://github.com/emacs-straight/denote-journal
+Updating /github/workspace/sources/denote-journal/
+Checking out 42ac0b1cd058dc093d5ffd96782cef094cc5add0
+Copying files (->) and directories (=>)
+  from /github/workspace/sources/denote-journal/
+  to /tmp/denote-journal-1BJf9B/denote-journal-0.3.0.0.20270102.4/
+    denote-journal-pkg.el -> denote-journal-pkg.el
+    denote-journal.el -> denote-journal.el
+    dir -> dir
+    denote-journal.info -> denote-journal.info
+Created denote-journal-0.3.0.0.20270102.4.tar containing:
+  denote-journal-0.3.0.0.20270102.4/
+  denote-journal-0.3.0.0.20270102.4/denote-journal-pkg.el
+  denote-journal-0.3.0.0.20270102.4/denote-journal.el
+  denote-journal-0.3.0.0.20270102.4/denote-journal.info
+  denote-journal-0.3.0.0.20270102.4/dir
+Built denote-journal in 0.762s, finished at 2027-01-02T09:15:25+0000

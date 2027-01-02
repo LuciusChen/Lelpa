@@ -1,0 +1,9 @@
+(mongodb
+ . [(0 1 1 0 20261229 30) ((emacs (29 1)))
+    "Native MongoDB protocol client" tar
+    ((:url . "https://github.com/LuciusChen/mongodb.el")
+     (:commit . "5acab472d70c9dd40f022612be20bf09ffa16e65")
+     (:revdesc . "5acab472d70c") (:keywords "data" "tools")
+     (:authors ("Lucius Chen" . "chenyh572@gmail.com"))
+     (:maintainers ("Lucius Chen" . "chenyh572@gmail.com"))
+     (:maintainer "Lucius Chen" . "chenyh572@gmail.com"))])

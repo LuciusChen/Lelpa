@@ -1,0 +1,10 @@
+(markdown-mode
+ . [(2 8 0 20270101 54) ((emacs (28 1)))
+    "Major mode for Markdown-formatted text" tar
+    ((:url . "https://jblevins.org/projects/markdown-mode/")
+     (:commit . "3721a84cf530caa9b6f27fce050ea1384027bac8")
+     (:revdesc . "3721a84cf530")
+     (:keywords "markdown" "github flavored markdown" "itex")
+     (:authors ("Jason R. Blevins" . "jblevins@xbeta.org"))
+     (:maintainers ("Jason R. Blevins" . "jblevins@xbeta.org"))
+     (:maintainer "Jason R. Blevins" . "jblevins@xbeta.org"))])

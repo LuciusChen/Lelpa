@@ -1,0 +1,9 @@
+(courier
+ . [(0 2 0 0 20261216 35) ((emacs (29 1)) (transient (0 4 1)))
+    "Curl-backed HTTP client" tar
+    ((:url . "https://github.com/LuciusChen/courier")
+     (:commit . "26e7303bd7181aa6d873b000998de48a182196e4")
+     (:revdesc . "26e7303bd718")
+     (:authors ("Lucius Chen" . "chenyh572@gmail.com"))
+     (:maintainers ("Lucius Chen" . "chenyh572@gmail.com"))
+     (:maintainer "Lucius Chen" . "chenyh572@gmail.com"))])

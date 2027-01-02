@@ -1,0 +1,9 @@
+(citar-denote
+ . [(2 5 4) ((emacs (29 1)) (citar (1 4)) (denote (4 1)))
+    "Minor mode integrating Citar and Denote" tar
+    ((:url . "https://github.com/pprevos/citar-denote")
+     (:commit . "99785ffc52b4fdfd37fc71daa8a529128924c5fb")
+     (:revdesc . "99785ffc52b4")
+     (:authors ("Peter Prevos" . "peter@prevos.net"))
+     (:maintainers ("Peter Prevos" . "peter@prevos.net"))
+     (:maintainer "Peter Prevos" . "peter@prevos.net"))])

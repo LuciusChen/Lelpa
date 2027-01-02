@@ -1,0 +1,13 @@
+
+ • Building package closql
+From https://github.com/magit/closql
+Checking out c9230744e104efe1751dd27245e9700a40018425
+Copying files (->) and directories (=>)
+  from /github/workspace/sources/closql/
+  to /tmp/closql-dqqwI8/closql-2.5.1/
+    closql.el -> closql.el
+Created closql-2.5.1.tar containing:
+  closql-2.5.1/
+  closql-2.5.1/closql-pkg.el
+  closql-2.5.1/closql.el
+Built closql in 0.030s, finished at 2027-01-02T09:16:26+0000

@@ -1,0 +1,9 @@
+(denote-markdown
+ . [(0 3 0 0 20261231 3) ((emacs (28 1)) (denote (4 0 0)))
+    "Extensions that better integrate Denote with Markdown" tar
+    ((:url . "https://github.com/protesilaos/denote-markdown")
+     (:commit . "f86f3b568b53ca5fdcc056ff1bd6bff1c0d01bd7")
+     (:revdesc . "f86f3b568b53")
+     (:authors ("Protesilaos" . "info@protesilaos.com"))
+     (:maintainers ("Protesilaos" . "info@protesilaos.com"))
+     (:maintainer "Protesilaos" . "info@protesilaos.com"))])

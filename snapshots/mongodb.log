@@ -1,0 +1,14 @@
+
+ • Building package mongodb
+From https://github.com/LuciusChen/mongodb.el
+Updating /github/workspace/sources/mongodb/
+Checking out 5acab472d70c9dd40f022612be20bf09ffa16e65
+Copying files (->) and directories (=>)
+  from /github/workspace/sources/mongodb/
+  to /tmp/mongodb-yI9yOQ/mongodb-0.1.1.0.20261229.30/
+    mongodb.el -> mongodb.el
+Created mongodb-0.1.1.0.20261229.30.tar containing:
+  mongodb-0.1.1.0.20261229.30/
+  mongodb-0.1.1.0.20261229.30/mongodb-pkg.el
+  mongodb-0.1.1.0.20261229.30/mongodb.el
+Built mongodb in 0.872s, finished at 2027-01-02T09:16:13+0000

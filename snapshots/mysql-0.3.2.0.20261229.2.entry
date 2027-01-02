@@ -1,0 +1,9 @@
+(mysql
+ . [(0 3 2 0 20261229 2) ((emacs (28 1)))
+    "Pure Elisp MySQL wire protocol client" tar
+    ((:url . "https://github.com/LuciusChen/mysql.el")
+     (:commit . "6b9d7b37590568be856e8c4f7dc14deeffdf7078")
+     (:revdesc . "6b9d7b375905") (:keywords "comm" "data")
+     (:authors ("Lucius Chen" . "chenyh572@gmail.com"))
+     (:maintainers ("Lucius Chen" . "chenyh572@gmail.com"))
+     (:maintainer "Lucius Chen" . "chenyh572@gmail.com"))])

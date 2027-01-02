@@ -1,0 +1,15 @@
+(forge
+ . [(0 7 0)
+    ((emacs (29 1)) (compat (31 1)) (closql (2 5)) (cond-let (1 1))
+     (emacsql (4 4)) (ghub (5 4)) (llama (1 0)) (magit (4 8))
+     (markdown-mode (2 8)) (transient (0 14)) (yaml (1 2)))
+    "Access Git forges from Magit" tar
+    ((:url . "https://github.com/magit/forge")
+     (:commit . "30c4353d5996a4f143ea4b9a3121d092f707d783")
+     (:revdesc . "v0.7.0-0-g30c4353d5996")
+     (:keywords "git" "tools" "vc")
+     (:authors ("Jonas Bernoulli" . "emacs.forge@jonas.bernoulli.dev"))
+     (:maintainers
+      ("Jonas Bernoulli" . "emacs.forge@jonas.bernoulli.dev"))
+     (:maintainer "Jonas Bernoulli"
+		  . "emacs.forge@jonas.bernoulli.dev"))])

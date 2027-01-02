@@ -1,0 +1,26 @@
+
+ • Building package ghub
+From https://github.com/magit/ghub
+Updating /github/workspace/sources/ghub/
+Checking out 97c806501cefebb9d055ebf372085db128b83952
+Copying files (->) and directories (=>)
+  from /github/workspace/sources/ghub/
+  to /tmp/ghub-lBGrob/ghub-5.4.1/
+  ! lisp/ghub-graphql.el -> ghub-graphql.el
+  ! lisp/ghub-legacy.el -> ghub-legacy.el
+  ! lisp/ghub.el -> ghub.el
+  ! lisp/gsexp.el -> gsexp.el
+  ! docs/ghub.texi -> ghub.texi
+    .dir-locals.el -> .dir-locals.el
+Generating ghub.info
+Created ghub-5.4.1.tar containing:
+  ghub-5.4.1/
+  ghub-5.4.1/.dir-locals.el
+  ghub-5.4.1/dir
+  ghub-5.4.1/ghub-graphql.el
+  ghub-5.4.1/ghub-legacy.el
+  ghub-5.4.1/ghub-pkg.el
+  ghub-5.4.1/ghub.el
+  ghub-5.4.1/ghub.info
+  ghub-5.4.1/gsexp.el
+Built ghub in 1.052s, finished at 2027-01-02T09:15:45+0000

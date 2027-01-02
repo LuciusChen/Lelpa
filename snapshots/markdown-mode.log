@@ -1,0 +1,14 @@
+
+ • Building package markdown-mode
+From https://github.com/jrblevin/markdown-mode
+Updating /github/workspace/sources/markdown-mode/
+Checking out 3721a84cf530caa9b6f27fce050ea1384027bac8
+Copying files (->) and directories (=>)
+  from /github/workspace/sources/markdown-mode/
+  to /tmp/markdown-mode-728KUO/markdown-mode-2.8.0.20270101.54/
+    markdown-mode.el -> markdown-mode.el
+Created markdown-mode-2.8.0.20270101.54.tar containing:
+  markdown-mode-2.8.0.20270101.54/
+  markdown-mode-2.8.0.20270101.54/markdown-mode-pkg.el
+  markdown-mode-2.8.0.20270101.54/markdown-mode.el
+Built markdown-mode in 1.267s, finished at 2027-01-02T09:16:06+0000

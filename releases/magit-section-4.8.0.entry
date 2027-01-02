@@ -1,0 +1,12 @@
+(magit-section
+ . [(4 8 0)
+    ((emacs (29 1)) (compat (31 1)) (cond-let (1 1)) (llama (1 0)))
+    "Sections for read-only buffers" tar
+    ((:url . "https://github.com/magit/magit")
+     (:commit . "5cf8e7bdf0cbaaf792fa20ad010c9b2fad7a11a3")
+     (:revdesc . "v4.8.0-0-g5cf8e7bdf0cb") (:keywords "tools")
+     (:authors ("Jonas Bernoulli" . "emacs.magit@jonas.bernoulli.dev"))
+     (:maintainers
+      ("Jonas Bernoulli" . "emacs.magit@jonas.bernoulli.dev"))
+     (:maintainer "Jonas Bernoulli"
+		  . "emacs.magit@jonas.bernoulli.dev"))])
